@@ -86,12 +86,12 @@ Verify that **Find Best Match** displays a complete explanation after the Groq l
 
 ## Vibe Log
 
-The team used ChatGPT and Codex for planning, code generation, interface revisions, tests and debugging. Groq supplies explanations at runtime. The prompts below summarise the working conversations.
+The team used ChatGPT for planning, code generation, interface revisions, tests and debugging. Groq supplies explanations at runtime. The prompts below summarise the working conversations.
 
 | Stage | Prompt or decision | What changed and how we checked it |
 | --- | --- | --- |
 | Scope | Compare all ten briefs and choose a demo with technical depth. | We chose PS 08 and used cancellation to test whether a ranking alone was enough. |
-| Matching | Split 300 servings across eligible centres and reassign cancelled pickups. | Codex implemented the TypeScript search. Tests check expiry, delays, capacity limits and cancellation. |
+| Matching | Split 300 servings across eligible centres and reassign cancelled pickups. | chatgpt implemented the TypeScript search. Tests check expiry, delays, capacity limits and cancellation. |
 | Frontend v1–v2 | Build a working rescue desk, add score details and a cancellation demo. | Created the donation form, map, matching console, live countdown and local history. Tested donation creation and cancellation in Chromium. |
 | Frontend v3 | Use bold typography, smooth scrolling and a coherent landing page. | Added original AnnaSetu content, animated backgrounds, feature navigation and scroll transitions. |
 | Frontend v4 | Improve the recipient network and history while preserving existing features. | Added ranked cards, score meters, a table toggle, expandable history and a Save Plan action. Browser checks covered the card switch, saving and restoring a centre. |
