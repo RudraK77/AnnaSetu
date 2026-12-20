@@ -4,8 +4,14 @@
 
 Open the live demo · Public repository
 
-A wedding hall has 300 surplus servings and 90 minutes left. The nearest centre can collect only 120. AnnaSetu helps a coordinator split the batch across nearby centres and revise the plan if a pickup falls through.
+A wedding hall has 300 surplus servings and 90 minutes left. The highest-ranked centre can collect only 120 servings. AnnaSetu helps a coordinator split the batch across nearby centres and revise the plan if a pickup falls through.
 
+## Target Users
+
+- **Food Donors:** Restaurants, hotels, wedding halls and caterers managing surplus food.
+- **Recipient Organisations:** NGOs, shelters and community kitchens accepting food donations within their available capacity.
+- **Food Rescue Coordinators:** Individuals responsible for matching donations, coordinating pickups and managing last-minute cancellations.
+  
 ## Signature feature — Smart Split and automatic replanning
 
 A ranked list tells a donor whom to call first. Coordinators also need to know how much each centre can take. Smart Split compares groups of up to three independent pickups, maximises assigned quantity and breaks ties using the shortest combined direct distance. If a centre cancels, the planner recomputes the split and shows any shortfall.
