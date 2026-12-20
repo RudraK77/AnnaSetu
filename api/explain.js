@@ -26,7 +26,7 @@ export default async function handler(req, res) {
     },
     body: JSON.stringify({
       model: process.env.GROQ_MODEL || "llama-3.1-8b-instant",
-      max_tokens: 120,
+      max_completion_tokens: 1024,
       messages: [
         {
           role: "user",
